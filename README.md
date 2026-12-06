@@ -235,4 +235,4 @@ BSD 3-clause, see [COPYING](./COPYING). The OS and package tracking is copyright
 
 This package is derived from zeek-os-package-tracking by Johanna Amann. That original work was supported by the US National Science Foundation under grant [OAC-1642161](https://nsf.gov/awardsearch/showAward?AWD_ID=1642161&HistoricalAwards=false). Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors or originators, and do not necessarily reflect the views of the National Science Foundation.
 
-The detectors, the generator and the tests were added at Lawrence Berkeley National Laboratory.
+The detectors, the generator and the tests were added at Lawrence Berkeley National Laboratory by Aashish Sharma.

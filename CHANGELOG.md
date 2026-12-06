@@ -3,6 +3,10 @@
 Versions are git tags. Each section is the message of that release's commit in
 the public repository.
 
+## 1.0.1
+
+Working Version. 
+
 ## 1.0.0
 
 First release of os-package-inventory: a passive inventory of operating
