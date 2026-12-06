@@ -1,0 +1,11 @@
+#!/bin/sh
+# Copy the package's scripts into ./<name> (default: pkg) WITHOUT a generated
+# osv-package-cves.zeek, so that tests give the same result in a checkout where
+# tools/osv-to-zeek.py has been run.
+set -e
+dst=${1:-pkg}
+mkdir -p "$dst"
+for f in "$PACKAGE"/*.zeek; do
+    case "$f" in */osv-package-cves.zeek) continue;; esac
+    cp "$f" "$dst/"
+done

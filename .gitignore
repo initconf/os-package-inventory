@@ -1,0 +1,10 @@
+.sw*
+.DS_Store
+*.log
+__pycache__/
+
+# Generated daily by tools/osv-to-zeek.py
+/osv-package-cves.zeek
+
+tests/.tmp/
+tests/.btest.failed.dat

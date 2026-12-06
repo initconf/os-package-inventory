@@ -1,0 +1,31 @@
+[package]
+summary = Passive inventory of operating systems and installed packages from package-manager traffic, with end-of-life and CVE detectors.
+description =
+    Builds an inventory of operating systems and installed packages from the
+    plain-HTTP requests package managers make (APT, libdnf/dnf5, FreeBSD pkg
+    and freebsd-update, Windows CryptoAPI), with no agent and no scanning.
+    .
+    Three detectors run on top of it: hosts on an end-of-life OS release and
+    the ones that keep running it for days; apt versions with known
+    root-level CVEs; and downloads of package versions the distribution has
+    since patched, matched against CVE data generated from OSV.dev.
+    .
+    Based on 0xxon/zeek-os-package-tracking, which provides the tracking.
+    Load one of the two packages, not both.
+credits =
+    Johanna Amann (OS and package tracking, from 0xxon/zeek-os-package-tracking)
+    Aashish Sharma (detectors, CVE table generator, tests)
+tags =
+    inventory
+    operating system
+    packages
+    software
+    end-of-life
+    cve
+    vulnerability
+    notice
+depends =
+    zeek >=8.1.0
+external_depends =
+    python3 >=3.8
+test_command = cd tests && btest -d
