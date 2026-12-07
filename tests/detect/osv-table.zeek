@@ -8,7 +8,7 @@
 # version only embeds a kernel version: no row.
 # @TEST-EXEC: ! grep -q -E '10\.0\.0\.(4|9|10)	' package_cve.out
 # One row per download, however many CVEs it is missing.
-# @TEST-EXEC: test "$(wc -l < package_cve.out)" = "7"
+# @TEST-EXEC: test "$(wc -l < package_cve.out)" -eq 7
 
 function pkg(h: addr, os: string, osv: string, p: string, v: string)
 	{

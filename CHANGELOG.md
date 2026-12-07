@@ -3,6 +3,10 @@
 Versions are git tags. Each section is the message of that release's commit in
 the public repository.
 
+## 1.0.2
+
+- Fix a test that failed on macOS and the BSDs, where wc pads its output with spaces. zkg install ran that test and stopped. No change to the scripts.
+
 ## 1.0.1
 
 Working Version. 
